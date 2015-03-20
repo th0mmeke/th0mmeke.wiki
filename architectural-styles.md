@@ -7,6 +7,8 @@
   * [Elm](http://elm-lang.org/) - Functional Reactive language based on "signals"
   * [Presentation: Reactive Principles](http://www.infoq.com/presentations/reactive-principles)
 
+## Flow-based (similarities to event-based)
+
 ## REST
 
   * [A REST Reader](http://www.infoq.com/articles/rest-reading-list?utm_source=infoqEmail&utm_medium=WeeklyNL_EditorialContentDevelopment&utm_campaign=12302014news)
