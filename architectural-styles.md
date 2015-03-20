@@ -2,6 +2,7 @@
 
 ## Reactive/Event based - also see Reactive Manifesto
 
+  * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
   * [React](facebook.github.io/react/)
   * [Elm](http://elm-lang.org/) - Functional Reactive language based on "signals"
   * [Presentation: Reactive Principles](http://www.infoq.com/presentations/reactive-principles)
