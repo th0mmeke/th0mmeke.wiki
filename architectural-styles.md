@@ -1,0 +1,13 @@
+# Architectural Styles
+
+## Reactive/Event based - also see Reactive Manifesto
+
+  * [React](facebook.github.io/react/)
+  * [Elm](http://elm-lang.org/) - Functional Reactive language based on "signals"
+  * [Presentation: Reactive Principles](http://www.infoq.com/presentations/reactive-principles)
+
+## REST
+
+  * [A REST Reader](http://www.infoq.com/articles/rest-reading-list?utm_source=infoqEmail&utm_medium=WeeklyNL_EditorialContentDevelopment&utm_campaign=12302014news)
+  * Stefan Tilkov's [presentation](http://www.infoq.com/presentations/rest-misconceptions) to BuildStuff 2014
+  * HATEOAS - http://tools.ietf.org/html/draft-nottingham-json-home-03 - draft standard/guidelines

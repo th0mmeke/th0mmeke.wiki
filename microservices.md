@@ -1,0 +1,34 @@
+From HighScalability.com [post](http://www.google.com/url?q=http%3A%2F%2Fhighscalability.com%2Fblog%2F2014%2F7%2F28%2Fthe-great-microservices-vs-monolithic-apps-twitter-melee.html&sa=D&sntz=1&usg=AFQjCNE9gOnEG6hTcNG5550BaNs9sAMj7Q): 
+
+* [App Platform clouds - from servers, to paas, and back to servers](http://www.google.com/url?q=http%3A%2F%2Fmichaelneale.blogspot.com%2F2013%2F08%2Fapp-platform-clouds-from-servers-to.html&sa=D&sntz=1&usg=AFQjCNH40COnbkMesyjQ8cz3_0_QXMEilA) 
+* [Adrian Cockcroft on Microservices and DevOps](http://www.google.com/url?q=http%3A%2F%2Fwww.infoq.com%2Finterviews%2Fadrian-cockcroft-microservices-devops&sa=D&sntz=1&usg=AFQjCNG_NDYO0fc9gnu7-w6W8O4BAwo2_g) 
+* [The Microservice Architecture Sounds Like Service-Oriented Architecture](http://www.google.com/url?q=http%3A%2F%2Fwww.petrikainulainen.net%2Fsoftware-development%2Fdesign%2Fthe-microservice-architecture-sounds-like-service-oriented-architecture%2F&sa=D&sntz=1&usg=AFQjCNEdeTNysPjyEu1k41Eo6S1qNk8Vxw) 
+* [Velocity and Volume (or Speed Wins) by Adrian Cockcroft](https://www.youtube.com/watch?v=wyWI3gLpB8o) 
+* [Microservices - Money for old rope or re-badging SOA for the cool kids](http://www.google.com/url?q=http%3A%2F%2Fservice-architecture.blogspot.com%2F2014%2F03%2Fmicroservices-money-for-old-rope-or-re.html&sa=D&sntz=1&usg=AFQjCNESxhwFBeijv-uOjYf3aTfM_-8sbw) 
+* [Services, Microservices, Nanoservices – oh my!](http://www.google.com/url?q=http%3A%2F%2Farnon.me%2F2014%2F03%2Fservices-microservices-nanoservices%2F&sa=D&sntz=1&usg=AFQjCNFFCqshNwjzsnE1zy8uCjVRznBVMQ) 
+* [The microservice declaration of independence](https://docs.google.com/document/d/1LsaEw790rMeV6ICaVUxZtf5FqHJSVpr8v-N0-IUDTK4/edit) * [CQRS](http://www.google.com/url?q=http%3A%2F%2Fmartinfowler.com%2Fbliki%2FCQRS.html&sa=D&sntz=1&usg=AFQjCNFZBxUrxbSxxYCbwi9JFbiCI5tQVQ) - Command Query Responsibility Segregation 
+* [Microservices: It’s not (only) the size that matters, it’s (also) how you use them – part 2](http://www.google.com/url?q=http%3A%2F%2Fwww.tigerteam.dk%2F2014%2Fmicro-services-its-not-only-the-size-that-matters-its-also-how-you-use-them-part-2%2F&sa=D&sntz=1&usg=AFQjCNHgbzHJC0MC84RSaTtIlPOqi6DKyw) 
+* [How Micro-Services approach worked out in production](http://www.google.com/url?q=http%3A%2F%2Fabdullin.com%2Fpost%2Fhow-micro-services-approach-worked-out-in-production%2F&sa=D&sntz=1&usg=AFQjCNHd4E-T-M9SBQeHsz-dW0YjMEbgCQ) 
+* [Micro Services: Java, the Unix Way](http://www.google.com/url?q=http%3A%2F%2Fwww.infoq.com%2Fpresentations%2FMicro-Services&sa=D&sntz=1&usg=AFQjCNGbRcdUIQY0bDk_l-bpE4Za8HxGqw) 
+* [Micro Service Architecture](http://www.google.com/url?q=http%3A%2F%2Fwww.slideshare.net%2Feduardsi%2Fmicro-service-architecture&sa=D&sntz=1&usg=AFQjCNEvAs64GWU5RwVP6I5qVrxehor4HA) 
+* [The buzz around microservices](http://www.google.com/url?q=http%3A%2F%2Fwww.planetgeek.ch%2F2014%2F03%2F18%2Fthe-buzz-around-microservices%2F&sa=D&sntz=1&usg=AFQjCNG98Gqu_z4l1dQelhzevGoegtkRkQ) 
+* [Micro SOA](https://groups.google.com/forum/#!topic/object-composition/e6K7KhKkdnM) thread on G+ 
+* [Micro and Nano Services](http://www.google.com/url?q=http%3A%2F%2Falexfalkowski.blogspot.com%2F2013%2F12%2Fmicro-and-nano-services.html&sa=D&sntz=1&usg=AFQjCNFxPkqusBCedKc6PTsN1eS-tjh3cw) 
+* Adrian Cockcroft [Tweet](https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2Fadrianco%2Fstatus%2F441883572618948608&sa=D&sntz=1&usg=AFQjCNHJ3Vu7CV8oYnNw1rerpIcMPgyMDA): Twitter microservices map looks just like the Netflix one. We called this the "Death Star" diagram 
+* [Micro Services Style Data Work Flow](http://www.google.com/url?q=http%3A%2F%2Fwww.markhneedham.com%2Fblog%2F2013%2F02%2F18%2Fmicro-services-style-data-work-flow%2F&sa=D&sntz=1&usg=AFQjCNHoGmuwQ943nBVVjHlQ0RaObNq_1w) 
+* [Scaling Gilt](http://www.google.com/url?q=http%3A%2F%2Fwww.slideshare.net%2Fslideshow%2Fembed_code%2F30059475%23&sa=D&sntz=1&usg=AFQjCNGRpMsuLxKDVg5bUT3hAoO_VQcAPQ) - From Monolithic Ruby App to Scala Distributed Micro-Services 
+* [What is Service Choreography?](http://www.google.com/url?q=http%3A%2F%2Fnic.ferrier.me.uk%2Fblog%2F2013_12%2Fwhat-is-service-choreography&sa=D&sntz=1&usg=AFQjCNE33J_BzqtdNbxAz6-JSuu6NSbljw) 
+* [Practical microservices - YOW 2013](http://www.google.com/url?q=http%3A%2F%2Fwww.slideshare.net%2Fspnewman%2Fpractical-microservices-yow-2013&sa=D&sntz=1&usg=AFQjCNEkS7t73ne9WB_GSDmgWTQRkDgPow) 
+* [Micro Service Architectures with James Lewis and Matt Collinge](http://www.google.com/url?q=http%3A%2F%2Fm.dotnetrocks.com%2Fshow.aspx%3FshowNum%3D917&sa=D&sntz=1&usg=AFQjCNFHAo9SdFNrFgS9KEODfxRktTuO6Q) 
+* [Building Clojure Services at Scale](http://www.google.com/url?q=http%3A%2F%2Fblog.josephwilk.net%2Fclojure%2Fbuilding-clojure-services-at-scale.html&sa=D&sntz=1&usg=AFQjCNGt_T1rLHm3kLpyEqVeF-EIqgh2Cw) 
+* [Micro-services - When should you use micro-services?](http://davidmorgantini.blogspot.co.uk/2013/08/micro-services-when-should-you-use.html?utm_source=buffer&utm_campaign=Buffer&utm_content=buffer933a0&utm_medium=twitter) 
+* [Aligning software architecture and code](http://www.google.com/url?q=http%3A%2F%2Fwww.codingthearchitecture.com%2F2013%2F07%2F03%2Faligning_software_architecture_and_code.html&sa=D&sntz=1&usg=AFQjCNF-DvVRS9WERY2MaSUVBMBY3b4z1g) - Monolithic architecture, micro-services or something in-between? 
+* [Microservices - a brief presentation](http://www.google.com/url?q=http%3A%2F%2Fdeveloper-blog.cloudbees.com%2F2013%2F10%2Fmicroservices-brief-presentation.html&sa=D&sntz=1&usg=AFQjCNGxfAxOxBD7jdQbYqvd5pkzJDGB7w) * [Micro-Service Architecture](http://www.google.com/url?q=http%3A%2F%2Fvimeo.com%2F55042628&sa=D&sntz=1&usg=AFQjCNF4-UAX3RRFFhb2_focuzITWQ2FFQ) by Fred George 
+* [Why Puppet, Chef, Ansible aren't good enough](https://www.google.com/url?q=https%3A%2F%2Fnews.ycombinator.com%2Fitem%3Fid%3D7378764&sa=D&sntz=1&usg=AFQjCNGefQvWaRUHKiWUX8eck9t71EJOTQ) 
+* [Stevey's Google Platforms Rant](http://www.google.com/url?q=http%3A%2F%2Fpastebin.com%2FFBbSkp2i&sa=D&sntz=1&usg=AFQjCNFAhE6XoStcxZN03LKPieLWfXScfg) 
+* [Netflix: How 'Separation of Concerns' Can Benefit Your API Design](http://www.google.com/url?q=http%3A%2F%2Fwww.programmableweb.com%2Fnews%2Fnetflix-how-separation-concerns-can-benefit-your-api-design%2Fanalysis%2F2014%2F03%2F04&sa=D&sntz=1&usg=AFQjCNELwzNzbiebak1UZyfONqVcbb905A) 
+* [Optimizing the Netflix API](http://www.google.com/url?q=http%3A%2F%2Ftechblog.netflix.com%2F2013%2F01%2Foptimizing-netflix-api.html&sa=D&sntz=1&usg=AFQjCNHYv7QKsVjbKlTXAovg9-VSCNvoAA) 
+
+Counter-views
+
+* [Kelly Sommers](https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2Fkellabyte%2Fstatus%2F413002813459812352&sa=D&sntz=1&usg=AFQjCNEEC-Z3f30MXBVy5hAh6JJDjWa_fQ): Modelling fads like micro services are bad because it makes people stop thinking and prematurely decide on boundaries for all things broadly 

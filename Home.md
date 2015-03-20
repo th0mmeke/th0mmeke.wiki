@@ -1,0 +1,75 @@
+# Principles
+
+  * Simplicity - Reddit database schema just key/value (in postgres), Netflix only uses public cloud (AWS)
+  * Microservices = "Loosely-coupled service oriented architecture with bounded contexts" - Adrian Cockcroft
+  * [Run your process like an open source project](http://tomayko.com/writings/adopt-an-open-source-process-constraints) (but not for product management or visioning)
+
+# Best practices
+
+  * [Flux (FaceBook unidirectional dataflow)](http://facebook.github.io/react/blog/2014/05/06/flux.html) - simplifies service operational dependencies
+  * [12factors (Heroku)](http://12factor.net/)
+  * [MustIgnore](http://www.martinfowler.com/articles/consumerDrivenContracts.html) pattern for extensibility - for forward and backward compatibility
+  * [OpenClosed](http://www.objectmentor.com/resources/articles/ocp.pdf) - "Software entities should be open for extension, but closed for modification" (Bertrand Meyer)
+  * [BoundedContext](http://martinfowler.com/bliki/BoundedContext.html) - internally-consistent subdivisions of a domain e.g., CQRS, or domains evolving at different speeds
+  * [Ambassador](https://docs.docker.com/articles/ambassador_pattern_linking/) - Docker service decoupling
+  * [Chaos Monkey](https://github.com/Netflix/SimianArmy/wiki/Chaos-Monkey) - failures will happen - deal with it
+  * CircuitBreaker pattern [NetFlix and Michael Nygard’s book “Release It! Design and Deploy Production-Ready Software”]
+  * [Hypermedia API architecture](architectural-styles)
+  * [EventSourcing](http://martinfowler.com/eaaDev/EventSourcing.html)
+  * [SemanticEvents](http://developers.soundcloud.com/blog/category/architecture)
+  * [Reactive Manifesto - event-driven, unblocking](http://www.reactivemanifesto.org/)
+  * CRDT (Commutative or Context-free Replicated Data Type) - [original paper](https://hal.inria.fr/inria-00177693/document) - for strong eventual consistency e.g., [in SoundCloud](http://www.infoq.com/interviews/bourgon-crdt-go)
+
+# Thought leaders
+
+  * [Adrian Cockcroft (ex-Netflix)](http://www.battery.com/our-team/member/adrian-cockcroft/)
+  * [Stefan Tilkov](https://www.innoq.com/blog/st/)
+  * [Jeremy Edberg (jedberg) (Netflix Reliability architect)] (https://www.youtube.com/watch?v=cCAO9moDucI)
+  * [Udi Dahan](http://www.udidahan.com/) - SOA - service boundaries
+
+# Case studies
+
+  * [[Migration to microservices]]
+  * [Mailchimp's ongoing redesign of their v2.0 API](http://devs.mailchimp.com/blog/taking-a-hard-look-at-api-v2-0/)
+  * LinkedIn Mobile [follows](http://thenextweb.com/dd/2014/07/14/linkedin-behind-scenes-2) Google Chrome release train strategy
+      * Release dates are set in stone (monthly)
+      * A/B testing is harder as now only have a limited number of releases (unlike web app)
+      * Similarly, can't do fail fast for same reason
+      * Features ship turned off, are turned on remotely later (by Lix?)
+      * Although all developers cram to make the train, turning-on/off removes risk of broken system
+  * http://www.infoq.com/news/2013/12/api-orchestration-layer
+  * http://www.infoq.com/news/2013/02/netflix-api-optimization
+  * http://thenextweb.com/dd/2013/12/17/future-api-design-orchestration-layer/
+
+# References
+
+  * [API Academy - API architectural styles](http://www.apiacademy.co/lessons/api-design/web-api-architectural-styles)
+  * [InfoQ SOA stream](http://www.infoq.com/soa)
+  * [InfoQ API design stream](http://www.infoq.com/api-design/)
+  * [Programmable Web](http://www.programmableweb.com) - general API stuff
+  * [The New Stack](http://thenewstack.io) - APIs and services
+  * [SOA School](http://soaschool.com)
+  * [Jeremy Edberg - video of presentation "Scalable Cloud Architectures"](https://www.youtube.com/watch?v=cCAO9moDucI)
+  * ["The stunning scale of AWS and what it means for the future"](http://highscalability.com/blog/2015/1/12/the-stunning-scale-of-aws-and-what-it-means-for-the-future-o.html)
+  * Cloud Computing Patterns : Fundamentals to Design, Build, and Manage Cloud Applications - Fehling, Christoph; Leymann, Frank; Retter, Ralph; Schupeck, Walter; Arbitter, Peter
+  * [OASIS TOSCA standard - Topology and Orchestration](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=tosca)
+
+# Books
+
+  * Release It!: Design and Deploy Production-Ready Software - Michael Nygard
+  * [[Leadership Agility]] - Joiner and Josephs
+  * The Phoenix Project - Kim, Behr, and Spafford
+  * Lean from the Trenches: Managing Large-Scale Projects with Kanban - Henrik Kniberg
+  * Implementing Domain Driven Design - Vaughn Vernon
+  * AntiFragile Software - Russ Miles [Kindle, from LeanPub]
+    * Perfection is unknowable; instead, work out how best to live today (Stoicism)
+    * Stressors (Taibi) improve software like weights improve muscles (e.g., innovation, wildly successful, system failures, not used enough, emergent reuse)
+  * [Cultivating Communities of Practice - Wenger, McDermott and Snyder](cultivating-communities-of-practice)
+  * [Software Architecture for Developers](https://leanpub.com/software-architecture-for-developers/read#leanpub-auto-documenting-software)
+  * The Agile Samurai: How Agile Masters Deliver Great Software (recommended by [TradeMe](http://nomad8.com/9-agile-steps-that-injected-magic-into-our-project/))
+  * [The Role of Leadership in Software Development - Mary Poppendieck](http://www.youtube.com/watch?v=ypEMdjslEOI)
+  * [Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation](http://www.informit.com/store/continuous-delivery-reliable-software-releases-through-9780321601919) - Humble, Farley - discussion of Deployment patterns
+  * Structured Analysis and Systems Specification - Tom DeMarco (1979) - for introduction of [cohesion](http://en.wikipedia.org/wiki/Cohesion_(computer_science))
+
+# [[Architectural Styles]]
+# [[Technologies]]
