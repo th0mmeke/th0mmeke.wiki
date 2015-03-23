@@ -1,6 +1,7 @@
 ## Yelp
 
-[Service Principles](https://github.com/Yelp/service-principles)
+* [Service Principles](https://github.com/Yelp/service-principles)
+* [Case study](http://www.infoq.com/news/2015/03/yelp-soa-break-monoliths)
 
 ## Shopify
 
