@@ -6,6 +6,7 @@
   * [React](facebook.github.io/react/)
   * [Elm](http://elm-lang.org/) - Functional Reactive language based on "signals"
   * [Presentation: Reactive Principles](http://www.infoq.com/presentations/reactive-principles)
+  * [Event stream processing](http://www.infoq.com/news/2015/03/events-streams-processing)
 
 ## Flow-based (similarities to event-based)
 
