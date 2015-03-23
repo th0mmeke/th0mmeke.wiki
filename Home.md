@@ -4,7 +4,7 @@
   * Microservices = "Loosely-coupled service oriented architecture with bounded contexts" - Adrian Cockcroft
   * [Run your process like an open source project](http://tomayko.com/writings/adopt-an-open-source-process-constraints) (but not for product management or visioning)
 
-# Best practices
+# Good practices
 
   * [Flux (FaceBook unidirectional dataflow)](http://facebook.github.io/react/blog/2014/05/06/flux.html) - simplifies service operational dependencies
   * [12factors (Heroku)](http://12factor.net/)
