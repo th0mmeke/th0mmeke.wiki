@@ -46,6 +46,7 @@
   * [API Academy - API architectural styles](http://www.apiacademy.co/lessons/api-design/web-api-architectural-styles)
   * [InfoQ SOA stream](http://www.infoq.com/soa)
   * [InfoQ API design stream](http://www.infoq.com/api-design/)
+  * [ChallengePost - virtual hackathons and challenges](http://challengepost.com/)
   * [Programmable Web](http://www.programmableweb.com) - general API stuff
   * [The New Stack](http://thenewstack.io) - APIs and services
   * [SOA School](http://soaschool.com)
