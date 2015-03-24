@@ -1,14 +1,10 @@
 <!-- --- title: Technologies -->
 
-Build -> Use (OSS) -> Buy (hosted/managed)
-
-[Node-red](nodered.org)
-
 ## Analytics
 
 [Hive and Presto for large-scale data queries](http://thenewstack.io/airbnbs-airpal-reflects-new-ways-to-query-and-get-answers-from-hive-and-hadoop/)
 
-## FOOS Docker PaaS
+## Docker PaaS
 
 * [Panamax](http://panamax.io/) - Docker+Fleet+CoreOS, from CenturyLink Labs
 * Dokku - very minimal one system PaaS - mini-Deis
