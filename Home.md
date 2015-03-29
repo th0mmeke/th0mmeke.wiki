@@ -54,6 +54,7 @@
   * ["The stunning scale of AWS and what it means for the future"](http://highscalability.com/blog/2015/1/12/the-stunning-scale-of-aws-and-what-it-means-for-the-future-o.html)
   * Cloud Computing Patterns : Fundamentals to Design, Build, and Manage Cloud Applications - Fehling, Christoph; Leymann, Frank; Retter, Ralph; Schupeck, Walter; Arbitter, Peter
   * [OASIS TOSCA standard - Topology and Orchestration](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=tosca)
+  * [What do you need to know to be a Javascript developer?](https://news.ycombinator.com/item?id=9285826)
 
 # Books
 
