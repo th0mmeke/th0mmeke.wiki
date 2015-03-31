@@ -55,6 +55,7 @@
   * Cloud Computing Patterns : Fundamentals to Design, Build, and Manage Cloud Applications - Fehling, Christoph; Leymann, Frank; Retter, Ralph; Schupeck, Walter; Arbitter, Peter
   * [OASIS TOSCA standard - Topology and Orchestration](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=tosca)
   * [What do you need to know to be a Javascript developer?](https://news.ycombinator.com/item?id=9285826)
+  * [Microsoft Research analysis of code quality practices](http://research.microsoft.com/en-us/news/features/nagappan-100609.aspx)
 
 # Books
 
