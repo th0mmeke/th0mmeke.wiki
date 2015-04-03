@@ -1,7 +1,8 @@
 <!-- --- title: Technologies -->
 ## Flow-based programming
 
-[Introductory slide-set](http://www.slideshare.net/SamuelLampa/flow-based-programming-an-overview) by Samuel Lampa (end-2013)
+- [Introductory slide-set](http://www.slideshare.net/SamuelLampa/flow-based-programming-an-overview) by Samuel Lampa (end-2013)
+- [J Paul Morrison's FBP pages](http://www.jpaulmorrison.com/fbp)
 
 ### Node.js FBP Tools
 - [NoFlo](noflojs.org)
