@@ -4,11 +4,11 @@
 [Introductory slide-set](http://www.slideshare.net/SamuelLampa/flow-based-programming-an-overview) by Samuel Lampa (end-2013)
 
 ### Node.js FBP Tools
-[NoFlo](noflojs.org)
-[Node-RED](nodered.org)
-[JSFBP](https://github.com/laverdet/node-fibers)
-NodeBLU/OctoBLU - Node-RED dockerized for cloud
-[FloHub](http://flowhub.io/)
+- [NoFlo](noflojs.org)
+- [Node-RED](nodered.org)
+- [JSFBP](https://github.com/laverdet/node-fibers)
+- NodeBLU/OctoBLU - Node-RED dockerized for cloud
+- [FloHub](http://flowhub.io/)
 
 ## Analytics
 
