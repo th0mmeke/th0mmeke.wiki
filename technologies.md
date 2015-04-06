@@ -7,6 +7,7 @@
 ### Node.js FBP Tools
 - [NoFlo](noflojs.org)
 - [Node-RED](nodered.org)
+  - [Introduction to Node-RED by TechRepublic](http://www.techrepublic.com/article/node-red/)
 - [JSFBP](https://github.com/laverdet/node-fibers)
 - NodeBLU/OctoBLU - Node-RED dockerized for cloud
 - [FloHub](http://flowhub.io/)
