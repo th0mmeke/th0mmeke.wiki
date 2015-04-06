@@ -40,6 +40,7 @@
   * http://www.infoq.com/news/2013/12/api-orchestration-layer
   * http://www.infoq.com/news/2013/02/netflix-api-optimization
   * http://thenextweb.com/dd/2013/12/17/future-api-design-orchestration-layer/
+  * [SOA at Credit Suisse](http://www.infoq.com/articles/service-oriented-architecture-at-credit-suisse)
 
 # References
 
