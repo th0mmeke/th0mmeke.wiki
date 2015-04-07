@@ -5,8 +5,9 @@
 - [J Paul Morrison's FBP pages](http://www.jpaulmorrison.com/fbp)
 
 ### Node.js FBP Tools
-- [NoFlo](noflojs.org)
-- [Node-RED](nodered.org)
+- [NoFlo](http://noflojs.org)
+  - UI from NoFlo-UI
+- [Node-RED](http://nodered.org)
   - [Introduction to Node-RED by TechRepublic](http://www.techrepublic.com/article/node-red/)
 - [JSFBP](https://github.com/laverdet/node-fibers)
 - NodeBLU/OctoBLU - Node-RED dockerized for cloud
