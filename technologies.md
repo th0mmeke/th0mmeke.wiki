@@ -6,12 +6,12 @@
 
 ### Node.js FBP Tools
 - [NoFlo](http://noflojs.org)
-  - UI from NoFlo-UI
+  - UI from [NoFlo-UI](https://github.com/noflo/noflo-ui) (or hosted by [FloHub](http://flowhub.io/))
 - [Node-RED](http://nodered.org)
   - [Introduction to Node-RED by TechRepublic](http://www.techrepublic.com/article/node-red/)
 - [JSFBP](https://github.com/laverdet/node-fibers)
 - NodeBLU/OctoBLU - Node-RED dockerized for cloud
-- [FloHub](http://flowhub.io/)
+
 
 ## Analytics
 
