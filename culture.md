@@ -18,6 +18,11 @@
       * [Running big retrospectives at Spotify](http://joakimsunden.com/2013/01/running-big-retrospectives-at-spotify/)
       * [Spotify product development process](https://dl.dropboxusercontent.com/u/1018963/Articles/HowSpotifyBuildsProducts.pdf)
   * Adscale
+  * Low-No Management
+    * Medium - using Holocracy
+    * Zappos - also Holocracy
+    * AngelList -1-(wo)man startups
+    * [Buffer](https://bufferapp.com/) - complete transparency
   * Valve (Steam/Halflife) - open allocation of people to teams (self-selecting) plus flat organization
   * {{:67484173.pdf|Morning Star Corporation}} - flat organization plus agreements between individuals
   * GitHub - open allocation
