@@ -20,7 +20,7 @@
 ## Docker PaaS
 
 * [Panamax](http://panamax.io/) - Docker+Fleet+CoreOS, from CenturyLink Labs
-* Dokku - very minimal one system PaaS - mini-Deis
+* [Dokku](https://github.com/progrium/dokku) - very minimal one system PaaS - mini-Deis
 * Deis
 * [Google Kubernetes](http://kubernetes.io/)
 * Marathon - built on Apache Mesos (init for Mesos) (at AirBnB, eBay etc)
