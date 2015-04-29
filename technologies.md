@@ -1,4 +1,17 @@
 <!-- --- title: Technologies -->
+
+## Cloud IDEs
+
+- Codebox
+  - Local workspace (the “CodeBox”) (256MB/512MB)
+  - CodeBox is Ubuntu with sudo access
+  - Local and cloud IDEs - but can only deploy to cloud in either case
+- Cloud9
+  - Local workspace (128MB/512MB)
+  - On OpenShift (RedHat) so RedHat VM - no sudo, no access to package management
+  - Dev in Amsterdam/EU, HQ in SF
+- Codeio (connections shaky)
+
 ## Flow-based programming
 
 - [Introductory slide-set](http://www.slideshare.net/SamuelLampa/flow-based-programming-an-overview) by Samuel Lampa (end-2013)
@@ -17,6 +30,19 @@
 
 [Hive and Presto for large-scale data queries](http://thenewstack.io/airbnbs-airpal-reflects-new-ways-to-query-and-get-answers-from-hive-and-hadoop/)
 
+## Service-as-a-Service
+- http://opdemand.com - managed Deis
+- https://objectrocket.com/ - managed Mongo and Redis
+
+## PaaS
+
+* AWS
+* Google Cloud Platform
+* Heroku (Force.com)
+* https://www.apcera.com/
+* Joyent, Modulus, Openshift (Javascript PaaS)
+* KimonoLabs (limited javascript PaaS, for data cleaning, api transformations)
+
 ## Docker PaaS
 
 * [Panamax](http://panamax.io/) - Docker+Fleet+CoreOS, from CenturyLink Labs
@@ -31,14 +57,3 @@
 * mist.io
 * boatyard.io
 * [Shipyard](https://github.com/shipyard/shipyard) - nice UI, container management, multiple engines (docker hosts)
-
-http://opdemand.com - managed Deis
-
-https://objectrocket.com/ - managed Mongo and Redis
-
-* AWS
-* Google Cloud Platform
-* Heroku (Force.com)
-* https://www.apcera.com/
-* Joyent, Modulus, Openshift (Javascript PaaS)
-* KimonoLabs (limited javascript PaaS, for data cleaning, api transformations)
