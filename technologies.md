@@ -39,9 +39,19 @@
 * AWS
 * Google Cloud Platform
 * Heroku (Force.com)
+  - Slugs are executable images with all dependencies, run in Dynos (containers)
+  - 2013 - required Amazon S3 or RDS for persistence, 2014 - now has Postgres Database-as-a-service
 * https://www.apcera.com/
-* Joyent, Modulus, Openshift (Javascript PaaS)
+* Joyent, Modulus (Javascript PaaS)
 * KimonoLabs (limited javascript PaaS, for data cleaning, api transformations)
+* OpenStack
+  -  Rackspace + HP + others - implementations not necessarily interoperable
+* OpenNebula
+* CloudFoundry - open source PaaS
+  - Driven by Pivotal + others
+* RedHat OpenShift (public or private Paas, plus open source version)
+  - Code, environment, config plus one or more Cartridges deployed to containers called Gears
+* Nodejitsu
 
 ## Docker PaaS
 
