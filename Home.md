@@ -57,6 +57,7 @@
   * [OASIS TOSCA standard - Topology and Orchestration](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=tosca)
   * [What do you need to know to be a Javascript developer?](https://news.ycombinator.com/item?id=9285826)
   * [Microsoft Research analysis of code quality practices](http://research.microsoft.com/en-us/news/features/nagappan-100609.aspx)
+  * The limitations of Hackathons - [Why I don't like hackathons](http://infotrope.net/2014/11/28/why-i-dont-like-hackathons-by-alex-bayley-aged-39-12/)
 
 # Books
 
