@@ -2,15 +2,15 @@
 
 ## Cloud IDEs
 
-- Codebox
+- [Codebox](http://codebox.io)
   - Local workspace (the “CodeBox”) (256MB/512MB)
   - CodeBox is Ubuntu with sudo access
   - Local and cloud IDEs - but can only deploy to cloud in either case
-- Cloud9
+- [Cloud9](http://c9.io)
   - Local workspace (128MB/512MB)
   - On OpenShift (RedHat) so RedHat VM - no sudo, no access to package management
   - Dev in Amsterdam/EU, HQ in SF
-- Codeio (connections shaky)
+- [Codeio](http:codeio.com) (connections shaky)
 
 ## Flow-based programming
 
