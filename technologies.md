@@ -25,7 +25,6 @@
 - [JSFBP](https://github.com/laverdet/node-fibers)
 - NodeBLU/OctoBLU - Node-RED dockerized for cloud
 
-
 ## Analytics
 
 [Hive and Presto for large-scale data queries](http://thenewstack.io/airbnbs-airpal-reflects-new-ways-to-query-and-get-answers-from-hive-and-hadoop/)
@@ -52,6 +51,7 @@
 * RedHat OpenShift (public or private Paas, plus open source version)
   - Code, environment, config plus one or more Cartridges deployed to containers called Gears
 * Nodejitsu
+* Apache Mesos + Marathon (Mesosphere - opensource) or JARVIS (Apple) or Aurora (Twitter) or Singularity (Hubspot)
 
 ## Docker PaaS
 
