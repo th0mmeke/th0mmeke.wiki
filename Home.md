@@ -20,6 +20,18 @@
   * [Reactive Manifesto - event-driven, unblocking](http://www.reactivemanifesto.org/)
   * CRDT (Commutative or Context-free Replicated Data Type) - [original paper](https://hal.inria.fr/inria-00177693/document) - for strong eventual consistency e.g., [in SoundCloud](http://www.infoq.com/interviews/bourgon-crdt-go)
 
+# Coding language popularity
+
+  * On [GitHub](http://arstechnica.com/information-technology/2015/08/githubs-top-coding-languages-show-open-source-is-everywhere/)
+
+# API
+
+  * API Testing - [Dredd](http://dredd.readthedocs.org/en/latest/) (CI testing of docs in API Blueprint against implementation)
+  * Definition leaders - [API Blueprint](https://apiblueprint.org/), RAML, Swagger
+  * Developer experience - [Moj.io and Automatic](http://arstechnica.com/cars/2015/06/automatic-and-mojio-bring-modern-luxury-gps-efficiency-to-15-year-old-clunkers/) - both with app stores and platforms for devs
+  * [Automatic](https://developer.automatic.com/)
+  * [Moj.io](https://developer.moj.io/)
+
 # Thought leaders
 
   * [Adrian Cockcroft (ex-Netflix)](http://www.battery.com/our-team/member/adrian-cockcroft/)
@@ -41,6 +53,7 @@
   * http://www.infoq.com/news/2013/02/netflix-api-optimization
   * http://thenextweb.com/dd/2013/12/17/future-api-design-orchestration-layer/
   * [SOA at Credit Suisse](http://www.infoq.com/articles/service-oriented-architecture-at-credit-suisse)
+  * [Netflix shuts down last of datacenters](http://arstechnica.com/information-technology/2015/08/netflix-shuts-down-its-last-data-center-but-still-runs-a-big-it-operation/) - but keeps content storage and CDN
 
 # References
 
