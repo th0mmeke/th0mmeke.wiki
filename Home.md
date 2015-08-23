@@ -27,6 +27,7 @@
 # API
 
   * API Testing - [Dredd](http://dredd.readthedocs.org/en/latest/) (CI testing of docs in API Blueprint against implementation)
+  * API Testing - [Runscope](http://thenewstack.io/new-tools-from-runscope-reflect-the-coming-ubiquity-of-microservices/)
   * Definition leaders - [API Blueprint](https://apiblueprint.org/), RAML, Swagger
   * Developer experience - [Moj.io and Automatic](http://arstechnica.com/cars/2015/06/automatic-and-mojio-bring-modern-luxury-gps-efficiency-to-15-year-old-clunkers/) - both with app stores and platforms for devs
   * [Automatic](https://developer.automatic.com/)
