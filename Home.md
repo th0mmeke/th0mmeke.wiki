@@ -12,7 +12,20 @@
     - External planning - what released when
     - To judge sprint content (if using sprints)
   - How to estimate
-    - Don't expect consistency between groups (although some methods to try)
+    - Effort vs value - estimate for a reason
+    - Estimate vs Real thing - most accurate estimate is the thing itself. Maybe you should just do rather than estimating
+    - Don't confuse map with territory - always uncertainty/risk
+      - Forecasting gets harder the further out you look - little things easier, but then get uncertainties when accumulated ( f(x) + g(x) + ... error bars)
+      - Unavoidable sources of inaccuracies - things change (people are busy, leave, problem changes, you learn more etc)
+    - Group estimate likely better than single persons estimate, but some anti-patterns - methods to maximize benefit, minimize anti-patterns
+      - Group estimates rely on shared context - needs to be established over time, or specifically before estimating (level setting)
+        - Corollary - Don't expect consistency between groups (although some methods do try)
+    - Reflect uncertainties in labels - gaps between labels increases as task gets bigger - match of uncertainty to size
+      - keep estimates within an order of magnitude (e.g., 1-8) - beyond that people struggle
+    - Expert opinion, analogy, disaggregation
+
+- Sources
+    https://www.mountaingoatsoftware.com/system/asset/file/15/aep_sample.pdf
 
 # Good practices
 
