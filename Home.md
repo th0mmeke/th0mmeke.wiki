@@ -11,6 +11,7 @@
     - To know if stories need to be refactored/rewritten
     - External planning - what released when
     - To judge sprint content (if using sprints)
+    - Might flush out risks if people disagree on story size
   - How to estimate
     - Effort vs value - estimate for a reason
     - Estimate vs Real thing - most accurate estimate is the thing itself. Maybe you should just do rather than estimating
