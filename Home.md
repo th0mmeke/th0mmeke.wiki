@@ -26,6 +26,7 @@
 
 - Sources
     https://www.mountaingoatsoftware.com/system/asset/file/15/aep_sample.pdf
+    http://bauer-information-technology.com/story-map_agile-estimation/
 
 # Good practices
 
