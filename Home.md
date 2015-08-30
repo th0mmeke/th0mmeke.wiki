@@ -4,6 +4,16 @@
   * Microservices = "Loosely-coupled service oriented architecture with bounded contexts" - Adrian Cockcroft
   * [Run your process like an open source project](http://tomayko.com/writings/adopt-an-open-source-process-constraints) (but not for product management or visioning)
 
+# Coaching
+
+# Estimating
+  - Why we estimate
+    - To know if stories need to be refactored/rewritten
+    - External planning - what released when
+    - To judge sprint content (if using sprints)
+  - How to estimate
+    - Don't expect consistency between groups (although some methods to try)
+
 # Good practices
 
   * [Flux (FaceBook unidirectional dataflow)](http://facebook.github.io/react/blog/2014/05/06/flux.html) - simplifies service operational dependencies
