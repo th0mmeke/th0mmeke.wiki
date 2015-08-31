@@ -23,7 +23,11 @@
         - Corollary - Don't expect consistency between groups (although some methods do try)
     - Reflect uncertainties in labels - gaps between labels increases as task gets bigger - match of uncertainty to size
       - keep estimates within an order of magnitude (e.g., 1-8) - beyond that people struggle
-    - Expert opinion, analogy, disaggregation
+    - Methods
+      - Expert opinion
+      - Analogy
+      - Disaggregation
+      - Calculation or Formula (e.g., FunctionPoints)
 
 - Sources
     https://www.mountaingoatsoftware.com/system/asset/file/15/aep_sample.pdf
