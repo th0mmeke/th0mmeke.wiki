@@ -28,6 +28,9 @@
       - Analogy
       - Disaggregation
       - Calculation or Formula (e.g., FunctionPoints) (generally too expensive for user stories)
+  - Pre-reqs
+    - Need stories defined enough that everyone shares a common understanding
+    - Some baseline - "this story is a '3'" - to level-set
 
 - Sources
     https://www.mountaingoatsoftware.com/system/asset/file/15/aep_sample.pdf
