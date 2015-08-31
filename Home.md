@@ -27,7 +27,7 @@
       - Expert opinion
       - Analogy
       - Disaggregation
-      - Calculation or Formula (e.g., FunctionPoints)
+      - Calculation or Formula (e.g., FunctionPoints) (generally too expensive for user stories)
 
 - Sources
     https://www.mountaingoatsoftware.com/system/asset/file/15/aep_sample.pdf
