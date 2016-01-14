@@ -36,6 +36,7 @@
   * [Architectural Epics](http://scaledagileframework.com/architectural-epic/) in Kanban
   * Four key traits of [Reactive](http://www.infoq.com/presentations/traits-reactive-applications) Apps: Event-Driven, Scalable, Resilient and Responsive, how they impact application design, how they interact, related technologies and techniques
   * Principles of [reactive](http://www.infoq.com/presentations/reactive-principles) applications, providing guidance on how to create reactive systems
+  * [Anti-patterns for Microservices](http://www.infoq.com/presentations/7-sins-microservices)
 
 ## Design
   - Is-a (inheritance) vs has-a (e.g., instance variables, mixins)
