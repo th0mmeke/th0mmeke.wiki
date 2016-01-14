@@ -87,6 +87,7 @@
   * http://thenextweb.com/dd/2013/12/17/future-api-design-orchestration-layer/
   * [SOA at Credit Suisse](http://www.infoq.com/articles/service-oriented-architecture-at-credit-suisse)
   * [Netflix shuts down last of datacenters](http://arstechnica.com/information-technology/2015/08/netflix-shuts-down-its-last-data-center-but-still-runs-a-big-it-operation/) - but keeps content storage and CDN
+  * [Scaling Uber](http://www.infoq.com/presentations/uber-scalability-arch)
 
 # References
 
