@@ -4,7 +4,8 @@
   * Microservices = "Loosely-coupled service oriented architecture with bounded contexts" - Adrian Cockcroft
   * [Run your process like an open source project](http://tomayko.com/writings/adopt-an-open-source-process-constraints) (but not for product management or visioning)
 
-# Coaching
+# Penny game
+  - [Capacity vs Output](http://spin.atomicobject.com/2016/01/19/penny-game-software-dev/)
 
 # Estimating
   - Why we estimate
