@@ -1,4 +1,4 @@
-# Agile Retrospectives
+# Facilitation
 
 [Facilitation at the back of the room](http://blog.crisp.se/2014/09/01/peterantman/facilitating-from-the-back-of-the-room-at-spotify) by Crisp.se using techniques from [Sharon Bowman](http://www.bowperson.com/)
 
