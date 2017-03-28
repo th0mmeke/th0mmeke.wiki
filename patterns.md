@@ -33,7 +33,6 @@
   * [Ambassador](https://docs.docker.com/articles/ambassador_pattern_linking/) - Docker service decoupling
   * [EventSourcing](http://martinfowler.com/eaaDev/EventSourcing.html)
   * [SemanticEvents](http://developers.soundcloud.com/blog/category/architecture)
-  * [Architectural Epics](http://scaledagileframework.com/architectural-epic/) in Kanban
   * Four key traits of [Reactive](http://www.infoq.com/presentations/traits-reactive-applications) Apps: Event-Driven, Scalable, Resilient and Responsive, how they impact application design, how they interact, related technologies and techniques
   * Principles of [reactive](http://www.infoq.com/presentations/reactive-principles) applications, providing guidance on how to create reactive systems
   * [Anti-patterns for Microservices](http://www.infoq.com/presentations/7-sins-microservices)
